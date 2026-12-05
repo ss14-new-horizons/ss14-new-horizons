@@ -4,7 +4,7 @@ using Robust.Shared.GameStates;
 namespace Content.Shared._Starlight.Eye.Blinding.Components;
 
 /// <summary>
-///     Component which just enables blinding for entity with this component, from <see cref="ChildBlockVisionComponent"/> parents.
+/// Component which just enables blinding for entity with this component, from <see cref="ChildBlockVisionComponent"/> parents.
 /// </summary>
 [RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
 [Access(typeof(ChildBlockVisionSystem))]
