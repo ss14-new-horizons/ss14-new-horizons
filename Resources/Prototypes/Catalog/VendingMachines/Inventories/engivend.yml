@@ -13,6 +13,7 @@
       CrowbarYellow: 8
       Multitool: 4
       NetworkConfigurator: 5
+      GeigerCounter: 3 # NH-Add
   - name: vending-machine-category-equipment
     icon: { entity: PowerCellMedium }
     startingInventory:
