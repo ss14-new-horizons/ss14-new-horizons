@@ -26,12 +26,12 @@
 Мы рады принять вклад от любого человека. Заходите в Discord, если хотите помочь. У нас есть [список задач и проблем](https://github.com/ss14-new-horizons/ss14-new-horizons/issues), которые нужно решить, и любой может за них взяться. Не бойтесь просить о помощи!
 Только убедитесь, что ваши изменения и PRы соответствуют [руководству по контрибьюту](https://docs.spacestation14.com/en/general-development/codebase-info/pull-request-guidelines.html).
 
-## Политика к коду сгенерированным ИИ
+## Политика к коду сгенерированному ИИ
 
 Не принимаются материалы, созданные с помощью ИИ без должных усилий и проверки. К ним относятся, в частности:
 
-- Любой код (включая YAML), сгенерированный через GitHub Copilot, ChatGPT и им подобными.
-- Изображения, аудиофайлы и другие ресурсы, созданные с помощью ИИ.
+- Любой код (включая YAML), сгенерированный GitHub Copilot, ChatGPT и им подобными.
+- Изображения, аудиофайлы и другие ресурсы (ассеты и медиа), созданные с помощью ИИ.
 - Автоматически сгенерированная документация, отчеты об ошибках (issue reports) или описания запросов на слияние (pull requests).
 
 ## Сборка
@@ -44,7 +44,7 @@
 
 ## Лицензия
 
-Код этого репозитория (проекта) лицензирован и распространяется под лицензией [**GNU Affero General Public License версии 3.0 или более поздней (AGPL-3.0-or-later)**](https://github.com/ss14-new-horizons/ss14-new-horizons/blob/master/LICENSE-AGPL-3.0-or-later.TXT), если не указано иное.
+Код этого репозитория (проекта) лицензирован и распространяется под лицензией [**GNU Affero General Public License версии 3.0 или более поздней (AGPL-3.0-or-later)**](https://github.com/ss14-new-horizons/ss14-new-horizons/blob/master/LICENSE-AGPL-3.0.TXT), если не указано иное.
 
 Оригинальный код игры [Space Station 14](https://github.com/space-wizards/space-station-14) лицензирован и распространяется под лицензией [**MIT**](https://github.com/ss14-new-horizons/ss14-new-horizons/blob/master/LICENSE-MIT.TXT).
 
