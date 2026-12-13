@@ -21,7 +21,7 @@ public abstract partial class SharedShuttleSystem : EntitySystem
     [Dependency] protected SharedTransformSystem XformSystem = default!;
     [Dependency] private EntityWhitelistSystem _whitelistSystem = default!;
 
-    public const float FTLRange = 256f;
+    public const float FTLRange = 512f; // NH-Tweak (256f, twice the nav viewrange. May be reverted if we implement quicker within-map FTL jumps)
     public const float FTLBufferRange = 8f;
     public const float TileDensityMultiplier = 800f;
 
@@ -197,6 +197,13 @@ public abstract partial class SharedShuttleSystem : EntitySystem
 
         // This is the already adjusted position
         var targetPosition = mapCoordinates.Position;
+
+        //Check for invalid entities.
+        if (!coordinates.IsValid(EntityManager) || !double.IsFinite(angle.Theta))
+        {
+            Log.Error($"Found invalid FTL destination with coordinates {coordinates} and angle {angle} for shuttle {shuttleUid}");
+            return false;
+        }
 
         // Check range even if it's cross-map.
         if ((targetPosition - ourPos).Length() > FTLRange)

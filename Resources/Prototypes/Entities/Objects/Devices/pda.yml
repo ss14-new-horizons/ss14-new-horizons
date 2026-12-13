@@ -76,13 +76,13 @@
     receiveFrequencyId: PDA
     prefix: device-address-prefix-console
     savableAddress: false
-  - type: WirelessNetworkConnection
+  - type: WirelessNetwork
     range: 500
   - type: CartridgeLoader
     uiKey: enum.PdaUiKey.Key
     cartridgeSlot:
-      priority: -1
       name: device-pda-slot-component-slot-name-cartridge
+      priority: 1
       ejectSound: /Audio/Machines/id_swipe.ogg
       insertSound: /Audio/Machines/id_insert.ogg
       whitelist:
@@ -462,6 +462,7 @@
       insertSound: null
   - type: CartridgeLoader
     cartridgeSlot:
+      priority: 1
       ejectSound: null
       insertSound: null
       whitelist:
@@ -775,7 +776,7 @@
     accentHColor: "#447987"
   - type: Icon
     state: pda-ce
-  # NH-Add-Start (Ganimed: gas analyzer app)
+  # NH-Add-Start
   - type: EntityTableContainerFill
     containers:
       preinstalled-program-container: !type:AllSelector
@@ -784,6 +785,8 @@
         - id: NotekeeperCartridge
         - id: NanoTaskCartridge
         - id: NewsReaderCartridge
+        - id: NetProbeCartridge # NH-Add
+        - id: AstroNavCartridge # NH-Add
         - id: AtmosTekCartridge # NH-Add (Ganimed: gas analyzer app)
   # NH-Add-End
 
@@ -1814,6 +1817,14 @@
   components:
   - type: Pda
     id: AgentIDCard
+
+- type: entity
+  parent: PassengerPDA
+  id: SyndiCovertPDA
+  suffix: Adaptive
+  components:
+  - type: Pda
+    id: SyndicateIDCardAdaptivePassenger
 
 - type: entity
   parent: BaseWidePDA

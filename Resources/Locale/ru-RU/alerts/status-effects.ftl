@@ -15,3 +15,9 @@ alerts-vow-silence-desc = Вы дали обет, запрещающий уст�
 
 alerts-blind-name = Слепой
 alerts-blind-desc = Вы толком не можете увидеть, что происходит вокруг вас.
+
+alerts-frail-name = [color=yellow]Хрупкость[/color]
+alerts-mild-frail-desc = Вы [color=yellow]хрупкий[/color]! Получаемые [color=white]{ damage-group-brute }[/color] и [color=white]{ damage-group-burn }[/color] типы урона увеличены!
+
+alerts-rushed-metabolism-name = Ускоренный метаболизм
+alerts-rushed-metabolism-desc = Ваш метаболизм ускорен. Реагенты в организме будут действовать быстрее.

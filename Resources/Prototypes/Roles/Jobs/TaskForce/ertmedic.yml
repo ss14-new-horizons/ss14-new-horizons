@@ -7,6 +7,12 @@
   startingGear: ERTMedicalGearEVA
   icon: "JobIconERTMedic"
   supervisors: job-supervisors-centcom
+  # NH-Add-Start (Job rework, ghostrole time requirements)
+  requirements:
+  - !type:DepartmentTimeRequirement
+    department: Medical
+    time: 10h
+  # NH-Add-End
   accessGroups:
   - AllAccess
   access:
@@ -43,10 +49,10 @@
     - Hypospray
     - BeakerSmallBruiz
     - BeakerSmallLace
-    - JugPunctTranex
-    - JugPyraDerma
-    - JugDexPlusSaline # End of first line
-    - JugTrico
+    - BluespaceBeakerPunctTranex
+    - BluespaceBeakerPyraDerma
+    - BluespaceBeakerDexPlusSaline # End of first line
+    - BluespaceBeakerTrico
     - BeakerSmallArith
     - BeakerSmallDiph
     - BeakerSmallSigy
@@ -69,16 +75,15 @@
   storage:
     back:
     - Hypospray
-    - JugPunctTranex
-    - JugPyraDerma
-    - JugDexPlusSaline
-    - JugTrico # End of first line
+    - BluespaceBeakerPunctTranex
+    - BluespaceBeakerPyraDerma
+    - BluespaceBeakerDexPlusSaline
+    - BluespaceBeakerTrico # End of first line
     - BeakerSmallArith
     - DefibrillatorCompact
     - MedkitCombatFilled
     - ClothingEyesGlassesChemical
     - ChemistryBottleOmnizine
-    - Truncheon
     belt:
     - Zipties
     - CrowbarRed
@@ -86,6 +91,7 @@
     - MagazineRifle
     - MagazineRifleIncendiary
     - MagazineRifleUranium # End of first line
+    - Stunbaton
     - Zipties
 
 - type: chameleonOutfit

@@ -28,7 +28,7 @@
       prob: 0.7
     - id: Multitool
       prob: 0.2
-    - id: trayScanner
+    - id: TRayScanner
       prob: 0.7
     - id: GasAnalyzer
       prob: 0.7
@@ -166,6 +166,7 @@
     children:
     - id: ClothingOuterHardsuitAtmos
     - id: OxygenTankFilled
+    - id: NitrogenTankFilled # NH-Add
     - id: ClothingMaskBreath
 
 - type: entity
@@ -198,7 +199,7 @@
     children:
     - id: ClothingHandsGlovesColorYellow
     - id: ClothingMaskGas
-    - id: trayScanner
+    - id: TRayScanner
     - id: RCD
     - id: RCDAmmo
     - id: MetalFoamGrenade
@@ -213,6 +214,7 @@
     children:
     - id: ClothingOuterHardsuitEngineering
     - id: OxygenTankFilled
+    - id: NitrogenTankFilled # NH-Add
     - id: ClothingShoesBootsMag
     - id: ClothingMaskBreath
 

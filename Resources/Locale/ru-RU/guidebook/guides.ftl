@@ -42,6 +42,7 @@ guide-entry-deltapressure = Разница давления
 guide-entry-atmostools = Атмосферные инструменты
 guide-entry-gasses = Газы
 guide-entry-botany = Ботаника
+guide-entry-plants = Растения
 guide-entry-shuttle-craft = Шаттлостроение
 guide-entry-networking = Сетевые соединения
 guide-entry-access-configurator = Конфигуратор доступа
@@ -94,6 +95,7 @@ guide-entry-defusal = Обезвреживание крупной бомбы
 guide-entry-criminal-records = Криминальные записи
 guide-entry-command = Командование
 guide-entry-service = Сервис
+guide-entry-civilian = Гражданские
 
 guide-entry-newplayer = Новичок? Вам сюда!
 guide-entry-charactercreation = Создание персонажа

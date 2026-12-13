@@ -20,6 +20,10 @@
           pipeDirection: South
     - type: CollideOnAnchor
     - type: SandboxCopyable
+    # NH-Add-Start (Starlight: Containers block vision)
+    - type: ChildBlockVision
+      enabled: false
+    # NH-Add-End
 
 - type: entity
   parent: [GasUnaryBase, AirSensorBase]
@@ -286,7 +290,7 @@
       transmitFrequencyId: AtmosMonitor
       sendBroadcastAttemptEvent: true
       examinableAddress: true
-    - type: WiredNetworkConnection
+    - type: WiredNetwork
     - type: PowerSwitch
     - type: AtmosMonitoringConsoleDevice
       navMapBlip: Thermoregulator

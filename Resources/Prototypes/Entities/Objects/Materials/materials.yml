@@ -98,6 +98,7 @@
   - type: Edible
     requiresSpecialDigestion: true
     solution: composite
+    delay: 2 # NH-Add (Takes longer to eat clothing)
   - type: FlavorProfile
     flavors:
     - fiber
@@ -166,6 +167,7 @@
   - type: Edible
     requiresSpecialDigestion: true
     solution: composite
+    delay: 2.5 # NH-Add (Takes longer to eat clothing)
   - type: Solution
     solution:
       maxVol: 20
@@ -431,6 +433,9 @@
     layers:
     - state: pyrotton_3
       map: ["base"]
+  - type: IgnitionSource
+    ignited: true
+    temperature: 400
   - type: Edible
     requiresSpecialDigestion: true
     solution: composite
