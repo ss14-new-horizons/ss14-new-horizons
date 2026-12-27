@@ -1,8 +1,8 @@
 <div class="header" align="center">
-<img alt="New Horizons" width="680" height="180" src="https://raw.githubusercontent.com/ss14-new-horizons/ss14-new-horizons/master/Resources/Textures/_NewHorizons/Logo/logo-nh.png">
+<img alt="New Horizons" width="680" height="180" src="https://raw.githubusercontent.com/ss14-new-horizons/ss14-new-horizons/master/Resources/Textures/_NewHorizons/Logo/logo.png">
 </div>
 
-Это репозиторий исходного кода проекта русскоязычного сервера **New Horizons** ("Новые Горизонты"), форка [Space Station 14](https://github.com/space-wizards/space-station-14), основанного на билде проекта [Corvax](https://github.com/space-syndicate/space-station-14).
+Это репозиторий исходного кода проекта русскоязычного сервера **New Horizons** («Новые Горизонты»), форка [Space Station 14](https://github.com/space-wizards/space-station-14), основанного на билде проекта [Corvax](https://github.com/space-syndicate/space-station-14).
 
 **Space Station 14** — это ремейк SS13, который работает на собственном движке [Robust Toolbox](https://github.com/space-wizards/RobustToolbox), написанном на C#.
 
@@ -30,14 +30,14 @@
 
 Не принимаются материалы, созданные с помощью ИИ без должных усилий и проверки. К ним относятся, в частности:
 
-- Любой код (включая YAML), сгенерированный GitHub Copilot, ChatGPT и им подобными.
+- Любой код (включая YAML), сгенерированный GitHub Copilot, ChatGPT или прочими моделями генеративного ИИ.
 - Изображения, аудиофайлы и другие ресурсы (ассеты и медиа), созданные с помощью ИИ.
-- Автоматически сгенерированная документация, отчеты об ошибках (issue reports) или описания запросов на слияние (pull requests).
+- Автоматически сгенерированная документация, отчеты об ошибках или описания PRов.
 
 ## Сборка
 
 1. Склонируйте этот репозиторий локально с помощью команды `git clone`
-2. Запустите `RUN_THIS.py` для инициализации подмодулей и скачивания движка.
+2. Запустите `RUN_THIS.py` или команду `submodule update --init --recursive` для инициализации модулей и скачивания движка.
 3. Скомпилируйте проект с помощью команды `dotnet build`.
 
 [Более подробная инструкция по запуску проекта.](https://station14.ru/wiki/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA_%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0)

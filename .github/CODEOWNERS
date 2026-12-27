@@ -3,17 +3,25 @@
 # Ping for all PRs
 * @HyperB1 @Yuoko @Gorox221
 
+# GitHub and root files
+/.github/** @HyperB1
+/* @HyperB1
+
+# Tools (Python)
+/Tools/** @HyperB1 @Gorox221
+
 # Prototypes (YAML)
 /Resources/*.yml @HyperB1 @Yuoko
 /Resources/Prototypes/** @HyperB1 @Yuoko
 
 # Maps
-/Resources/Prototypes/*/Maps/** @HyperB1 # individuals should later be replaced by the org's teams
-/Resources/Prototypes/Maps/** @HyperB1
-/Resources/Maps/** @HyperB1
+/Resources/Prototypes/*/Maps/** @HyperB1 @Yuoko # individuals should later be replaced by the org's teams
+/Resources/Prototypes/Maps/** @HyperB1 @Yuoko
+/Resources/Maps/** @HyperB1 @Yuoko
 
-# Sprites (PNG & JSON)
-/Resources/Textures/** @HyperB1
+# Sprites
+/Resources/Textures/**/*.png @HyperB1
+/Resources/Textures/**/*.json @HyperB1
 
 # Audio (OGG)
 /Resources/Audio/** @HyperB1
@@ -30,10 +38,3 @@
 # Guidebook (XML)
 /Resources/ServerInfo/** @HyperB1 @Yuoko
 /Resources/ServerInfo/*/ServerRules/** @HyperB1 @Yuoko
-
-# Tools (Python)
-/Tools/** @HyperB1 @Gorox221
-
-# GitHub and root files
-/.github/** @HyperB1
-/* @HyperB1

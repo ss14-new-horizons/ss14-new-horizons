@@ -18,4 +18,4 @@ jobs:
         with:
           dirtyLabel: "Ст: Мердж конфликт"
           repoToken: "${{ secrets.GITHUB_TOKEN }}"
-          commentOnDirty: "This pull request has conflicts, please resolve those before we can evaluate the pull request."
+          commentOnDirty: "В этом PR есть мердж-конфликты. Пожалуйста, решите их, прежде чем мы сможем рассмотреть ваш PR."
